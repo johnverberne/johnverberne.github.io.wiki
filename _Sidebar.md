@@ -1,2 +1,3 @@
-# * Contact the dev team
-* Contact projects
+## Contact the dev team
+## Contact projects
+## Manuals
