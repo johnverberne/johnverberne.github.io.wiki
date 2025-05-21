@@ -1,2 +1,2 @@
-* Contact the dev team
+# * Contact the dev team
 * Contact projects
